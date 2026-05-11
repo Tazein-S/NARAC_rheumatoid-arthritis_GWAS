@@ -1,0 +1,8 @@
+genotypename:    narac_pca1_input.bed
+snpname:         narac_pca1_input.bim
+indivname:       narac_pca1_input.fam
+evecoutname:     narac_pca1.evec
+evaloutname:     narac_pca1.eval
+numoutevec:      10
+numoutlieriter:  0
+familynames:     NO

@@ -1,0 +1,86 @@
+# PLINK binary files
+*.bed
+*.bim
+*.fam
+*.hh
+
+# PLINK output / logs
+*.log
+*.imiss
+*.lmiss
+*.genome
+*.sexcheck
+*.het
+*.prune.in
+*.prune.out
+*.eval
+*.evec
+
+# GWAS association results
+*.assoc.logistic
+*.with_a2.logistic
+
+# Text output files
+RA_okada_EUR.txt
+het_fails.txt
+high_F.txt
+low_F.txt
+outliers.txt
+related_pairs.txt
+sex_fails.txt
+sex_comparison.txt
+ibd.remove.txt
+ibd.duplicates.genome
+ibd.gt25.genome
+ibd.related.genome
+bim_a2.txt
+eigenvector.txt
+narac_pcs.txt
+raw_miss.*
+gwas_all.*
+gwas_females.*
+gwas_males.*
+gwas_interaction.*
+meta.*
+Fhet.log
+het_stats.log
+covariate.log
+README.smartpca
+PRS.summary.txt
+
+# PRSice output
+*.best
+*.mismatch
+*.prsice
+*.summary
+
+# METAL output
+METAANALYSIS1.TBL
+METAANALYSIS1.TBL.info
+
+# lib directory
+lib/
+
+# Keep scripts
+!data_cleaning.sh
+!genomic_regions.sh
+!polygenic_risk.sh
+!gwaplot.R
+!qq_umich_gc.R
+!plotPCs.R
+!Fstat.R
+!metal.txt
+
+# Keep images
+!gwas_all_manhattan.png
+!gwas_females_manhattan.png
+!gwas_males_manhattan.png
+!narac_pca1.evec.PC.1.2.jpeg
+!narac_pca1.evec.PC.1.3.jpeg
+!narac_pca1.evec.PC.2.3.jpeg
+!qq_umich.gwas_all.jpeg
+!qq_umich.gwas_females.jpeg
+!qq_umich.gwas_males.jpeg
+!hetplot.jpeg
+!Okada_base_NARAC_target_BARPLOT_2026-04-22.png
+!Okada_base_NARAC_target_HIGH-RES_PLOT_2026-04-22.png
